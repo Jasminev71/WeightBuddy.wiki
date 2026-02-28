@@ -1,5 +1,5 @@
-# CS 360 – Algorithms & Data Structures Enhancement  
-## Weight Buddy (Mobile Application)
+
+## Weight Buddy 
 
 ---
 
