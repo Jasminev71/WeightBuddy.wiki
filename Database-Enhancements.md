@@ -1,21 +1,10 @@
-## 🎯 Project Goals
+##Project Goals
 
 - Demonstrate relational database implementation in a mobile environment  
 - Apply schema-level data validation  
 - Improve query performance and data integrity  
 - Strengthen database reliability and maintainability  
 - Document improvements using professional technical documentation  
-
----
-
-## 🛠 Tech Stack
-
-- Java  
-- Android SDK  
-- SQLite  
-- SQLiteOpenHelper  
-- GridView  
-- CursorAdapter  
 
 ---
 
