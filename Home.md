@@ -9,6 +9,17 @@ Originally developed for a mobile architecture course, the application was later
 
 ---
 
+## Tech Stack
+
+- Java  
+- Android SDK  
+- SQLite  
+- SQLiteOpenHelper  
+- GridView  
+- CursorAdapter  
+
+---
+
 ## ▶ How to Run the Application
 
 ### Requirements
