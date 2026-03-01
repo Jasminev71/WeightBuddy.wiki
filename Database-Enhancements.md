@@ -1,4 +1,4 @@
-##Project Goals
+## Project Goals
 
 - Demonstrate relational database implementation in a mobile environment  
 - Apply schema-level data validation  
@@ -8,7 +8,7 @@
 
 ---
 
-## 🗂 Database Design
+## Database Design
 
 ### Users Table
 
@@ -30,7 +30,7 @@
 
 ---
 
-## 🚀 Enhancements Made
+## Enhancements Made
 
 The original implementation included a functional but basic database. The following improvements were introduced:
 
@@ -65,7 +65,7 @@ The original implementation included a functional but basic database. The follow
 
 ---
 
-## 🧪 CRUD Functionality
+##  CRUD Functionality
 
 Weight Buddy supports full CRUD operations:
 
@@ -78,11 +78,3 @@ All database interactions are handled through the `DatabaseHelper` class using p
 
 ---
 
-## 🔐 Security Considerations
-
-- Parameterized queries prevent SQL injection  
-- Unique username enforcement  
-- No raw SQL string concatenation  
-- Input validation prior to insertion  
-
----
